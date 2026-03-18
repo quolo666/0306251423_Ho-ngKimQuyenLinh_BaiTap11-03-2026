@@ -1,0 +1,125 @@
+body {
+    background-color: #f6f5fa;
+}
+
+.header {
+    padding: 15px 0px;
+    background-color: #388df5;
+}
+.header h1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 50px;
+}
+.header .nav-bar {
+    position: absolute;
+    right: 50px;
+    top: 50px;
+}
+.header .nav-bar a {
+    color: white;
+    text-decoration: none;
+    padding: 0px 30px;
+    font-size: 18px;
+}
+.container .tittle {
+    text-align: center;
+    color: #6d4fe3;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 80px;
+}
+.container .card-display {
+    padding: 0px 30px;
+}
+.container .card-display .card1 {
+    float: left;
+    border-radius: 10px;
+    width: 350px;
+    height: 500px;
+    background-color: #ffffff;
+}
+.container .card-display .card1 .img1 {
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.container .card-display .card1 h2, p {
+    padding: 0px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container .card-display .card1 a {
+    color: white;
+    text-decoration: none;
+    background-color: #07dde8;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-left: 20px;
+}
+
+.container .card-display .card2 {
+    float: left;
+    border-radius: 10px;
+    width: 350px;
+    height: 500px;
+    background-color: #ffffff;
+    margin-left: 300px;
+}
+.container .card-display .card2 .img2 {
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.container .card-display .card2 h2, p {
+    padding: 0px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container .card-display .card2 a {
+    color: white;
+    text-decoration: none;
+    background-color: #07dde8;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-left: 20px;
+}
+
+.container .card-display .card3 {
+    float: right;
+    border-radius: 10px;
+    width: 350px;
+    height: 500px;
+    background-color: #ffffff;
+}
+.container .card-display .card3 .img3 {
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.container .card-display .card3 h2, p {
+    padding: 0px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container .card-display .card3 a {
+    color: white;
+    text-decoration: none;
+    background-color: #07dde8;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-left: 20px;
+}
+.footer {
+    position: relative;
+    text-align: center;
+    color: white;
+    clear: both;
+    background-color: #333333;
+    padding: 15px 0px;
+    top: 50px;
+    margin: 0px;
+}

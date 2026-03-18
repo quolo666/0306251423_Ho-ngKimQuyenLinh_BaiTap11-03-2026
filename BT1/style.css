@@ -1,0 +1,79 @@
+.container .header {
+    padding: 20px 10px;
+    background-color: rgb(132, 199, 84);
+    text-align: left;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 30px;
+    margin: 0px;
+    font-weight: bold;
+}
+
+.container .main {
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container .main .left-side-bar {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    margin-top: 5px;
+}
+.container .main .left-side-bar a {
+    padding: 10px 10px;
+    background-color: rgb(241 241 241);
+    border: 3px solid rgb(231 231 231);
+    border-radius: 5px;
+    margin: 3px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container .main .main-content {
+    position: absolute;
+    width: 1000px;
+    top: 16%;
+    left: 17%;
+}
+
+.container .main .right-side-tittle {
+    font-size: smaller;
+}
+
+.container .main .right-side-bar {
+    position: absolute;
+    top: 13%;
+    right: 0.5%;
+    width: 250px;
+    border: 1px solid black;
+    border-radius: 5px;
+    height: 300px;
+    background-color: rgb(50 164 231);
+    color: white;
+}
+.container .main .right-side-bar h1 {
+    margin-top: 40px;
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: medium;
+}
+.container .main .right-side-bar p {
+    margin-left: 10px;
+}
+.container .footer {
+    position: absolute;
+    bottom: 34%;
+    left: 0%;
+    padding: 10px 420px;
+    background-color: rgb(241 241 241);
+    border: 3px solid rgb(231 231 231);
+    border-radius: 5px;
+}
+.container .footer span {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+}

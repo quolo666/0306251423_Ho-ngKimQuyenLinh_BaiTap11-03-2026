@@ -1,0 +1,55 @@
+.header {
+    padding: 50px 0;
+    background-color: #3599db;
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+}
+.header .offer-pop {
+    position: absolute;
+    top: 0px;
+    left: 35px;
+    padding: 10px 15px;
+    background-color: #e84e3c;
+    border-radius: 25px;
+}
+.container .navigation {
+    float: left;
+    background-color: #f2f2f2;
+    width: 300px;
+    height: 500px;
+    padding: 10px 20px;
+}
+.container .navigate-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.container p {
+    position: absolute;
+    top: 280px;
+    font-size: 18px;   
+}
+.container .content .image-cotent {
+    float: left;
+    margin-left: 5%;
+}   
+.container .content .image-cotent img {
+    width: 300px;
+    height: 300px;
+}
+.main-content {
+    float: left;
+}
+.button1 {
+    position: absolute;
+    background-color: #4d4d4d;
+    color: white;
+    padding: 10px 20px;
+    float: left;
+    left: 440px;
+    top: 450px;
+}
+.button1 a {
+    color: white;
+    text-decoration: none;
+}

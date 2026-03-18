@@ -1,0 +1,66 @@
+.header {
+    padding: 5px 10px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.container .sideBar {
+    float: left;
+    padding: 230px 30px;
+    background-color: rgb(244, 244, 244);
+    width: 250px;
+}
+.container .sideBar .sideBar-tittle {
+    position: absolute;
+    top: 17%;
+    left: 1.5%;
+    font-size: 20px;
+    font-weight: bold;
+}
+.container .sideBar .sideBar-content {
+    position: absolute;
+    top: 20%;
+    left: 1.5%;
+}
+.container .feature-box {
+    position: relative;
+    width: 1180px;
+    height: 120px;
+    top: 30px;
+    left: 30%;
+    background-color: rgb(255, 234, 167);
+}
+.container .feature-box .feature-tittle {
+    position: absolute;
+    left: 2%;
+}
+.container .feature-box .feature-notification {
+    position: absolute;
+    left: 92%;
+    top: 10%;
+    display: inline;
+    padding: 7px 10px;
+    background-color: rgb(220 53 69);
+    color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.container .feature-box .feature-content {
+    position: absolute;
+    top: 40%;
+    left: 2%;
+}
+.container .main-content {
+    position: absolute;
+    right: 52%;
+    top: 30%;
+    font-size: 18px;
+    font-weight: bold;
+}
+.footer {
+    clear: both;
+    padding: 10px 100px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
